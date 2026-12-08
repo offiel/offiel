@@ -1,0 +1,4 @@
+# SkyCastle token.txt
+# 한 줄에 토큰 하나. # 으로 시작하면 주석
+# 봇 토큰 예시: xxxxxx.yyyyyy.zzzzzz
+# 유저 토큰도 그대로 넣으면 됨
